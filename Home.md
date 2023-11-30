@@ -1,3 +1,1 @@
-Welcome to the choreographer wiki!
-
-This will be expanded on in the future!
+Please refer to the [Taiga Wiki](https://tree.taiga.io/project/queenofsquiggles-choreographer/wiki/home) for more details and the latest progress!
